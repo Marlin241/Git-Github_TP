@@ -1,1 +1,2 @@
-Bonjour à tous
+Bonjour à tous,
+bienvenue a la formation git et gitup
